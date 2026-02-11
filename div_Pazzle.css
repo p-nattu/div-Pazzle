@@ -1,0 +1,67 @@
+.red {
+    background-color: #f00;
+    width: 400px;
+    height: 100px;
+    position: relative;
+}
+
+.white {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    background-color: white;
+    display: flex;
+}
+
+.purple {
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    background-color: #6729a0;
+}
+
+.purple:first-child {
+    margin-left: 0;
+}
+
+.main {
+    display: flex;
+}
+
+.green {
+    background-color: #0a5;
+    width: 150px;
+    height: 250px;
+}
+
+.blue {
+    background-color: #2563eb;
+    width: 250px;
+    height: 250px;
+    position: relative;
+}
+
+.flex {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+}
+
+.orange {
+    background-color: #ff863f;
+    width: 140px;
+    height: 40px;
+    border: 5px solid white;
+    margin-top: 10px;
+}
+
+.orange:first-child {
+    margin-top: 0;
+}
+
+.yellow {
+    background-color: #fd0;
+    width: 400px;
+    height: 100px;
+}
